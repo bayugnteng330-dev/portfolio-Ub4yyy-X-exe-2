@@ -549,15 +549,21 @@ export default function Home() {
               {/* HANGING CARD */}
 
               <motion.div
-                animate={
-                  shouldReduceMotion
-                    ? undefined
-                    : { rotate: [-2, 2, -2] }
-                }
+                animate={{
+                  rotate: [-4, 4, -4],
+                  y: [0, 4, 0],
+                }}
                 transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                  ease: "easeInOut",
+                  rotate: {
+                    duration: 3,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  },
+                  y: {
+                    duration: 3,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  },
                 }}
                 className="relative z-10 flex flex-col items-center"
                 style={{ transformOrigin: "top center" }}
