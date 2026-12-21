@@ -872,7 +872,7 @@ export default function Home() {
               <svg
                 viewBox="0 0 1000 720"
                 preserveAspectRatio="none"
-                className="pointer-events-none absolute inset-0 hidden h-full w-full md:block"
+                className="pointer-events-none absolute inset-0 h-full w-full"
                 fill="none"
               >
                 {Array.from({ length: 6 }, (_, i) => {
@@ -900,7 +900,7 @@ export default function Home() {
               </svg>
 
               {/* MOBILE TITLE */}
-              <div className="relative z-10 mb-6 text-center md:hidden">
+              <div className="relative z-10 mb-5 text-center">
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl border border-blue-400/30 bg-blue-500/10 text-2xl text-blue-300 shadow-[0_0_30px_rgba(37,99,235,0.12)]">
                   {"</>"}
                 </div>
@@ -913,10 +913,10 @@ export default function Home() {
               </div>
 
               {/* TECH DIAGRAM */}
-              <div className="relative z-10 grid grid-cols-1 gap-3 md:grid-cols-[1fr_150px_1fr] md:items-center md:gap-5 lg:grid-cols-[1fr_180px_1fr] lg:gap-8">
+              <div className="relative z-10 grid grid-cols-[minmax(0,1fr)_54px_minmax(0,1fr)] items-center gap-1.5 sm:grid-cols-[minmax(0,1fr)_100px_minmax(0,1fr)] sm:gap-3 lg:grid-cols-[1fr_180px_1fr] lg:gap-8">
 
                 {/* LEFT SIDE */}
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-1 md:gap-4">
+                <div className="grid min-w-0 grid-cols-1 gap-2 sm:gap-3 lg:gap-4">
                   {techStack.slice(0, 6).map((tech, index) => (
                     <motion.div
                       key={tech.name}
@@ -926,49 +926,49 @@ export default function Home() {
                       whileHover={{ x: 5 }}
                       className="group flex min-h-[76px] items-center gap-3 rounded-xl border border-blue-400/10 bg-[#081120]/90 p-3 transition duration-300 hover:border-blue-400/40 hover:bg-blue-500/[0.07] hover:shadow-[0_0_25px_rgba(37,99,235,0.08)] sm:min-h-[90px] sm:p-4"
                     >
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/[0.04] sm:h-12 sm:w-12">
+                      <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-white/[0.04] sm:h-10 sm:w-10 lg:h-12 lg:w-12">
                         <img
                           src={tech.image}
                           alt={tech.name}
                           loading="lazy"
-                          className="h-7 w-7 object-contain transition duration-300 group-hover:scale-110 sm:h-9 sm:w-9"
+                          className="h-5 w-5 object-contain transition duration-300 group-hover:scale-110 sm:h-7 sm:w-7 lg:h-9 lg:w-9"
                         />
                       </div>
                       <div className="min-w-0">
-                        <h4 className="text-xs font-bold text-gray-200 transition group-hover:text-blue-300 sm:text-sm">
+                        <h4 className="break-words text-[9px] font-bold leading-tight text-gray-200 transition group-hover:text-blue-300 sm:text-xs lg:text-sm">
                           {tech.name}
                         </h4>
-                        <p className="mt-1 text-[10px] text-gray-500 sm:text-xs">
+                        <p className="mt-1 hidden text-[9px] leading-tight text-gray-500 min-[420px]:block sm:text-[10px] lg:text-xs">
                           {techDescriptions[tech.name]}
                         </p>
                       </div>
-                      <div className="ml-auto hidden h-2 w-2 rounded-full bg-blue-400 shadow-[0_0_10px_#60a5fa] md:block" />
+                      <div className="ml-auto hidden h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400 shadow-[0_0_10px_#60a5fa] sm:block" />
                     </motion.div>
                   ))}
                 </div>
 
                 {/* CENTER HUB */}
-                <div className="relative z-20 hidden md:flex md:justify-center">
+                <div className="relative z-20 flex justify-center">
                   <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ delay: 0.3, duration: 0.5 }}
                     className="flex h-32 w-32 flex-col items-center justify-center rounded-2xl border border-blue-400/40 bg-[#07152b] shadow-[0_0_35px_rgba(37,99,235,0.15)] lg:h-40 lg:w-40"
                   >
-                    <div className="mb-2 text-2xl text-blue-300 lg:text-3xl">
+                    <div className="mb-0.5 text-sm text-blue-300 sm:text-xl lg:mb-2 lg:text-3xl">
                       {"</>"}
                     </div>
-                    <span className="text-center text-xs font-black tracking-[0.2em] text-white lg:text-sm">
+                    <span className="text-center text-[7px] font-black tracking-wider text-white sm:text-[10px] lg:text-sm">
                       TECH
                       <br />
                       STACK
                     </span>
-                    <div className="mt-3 h-1 w-10 rounded-full bg-blue-400 shadow-[0_0_12px_#60a5fa]" />
+                    <div className="mt-1 h-0.5 w-5 rounded-full bg-blue-400 shadow-[0_0_12px_#60a5fa] sm:mt-2 sm:h-1 sm:w-8 lg:w-10" />
                   </motion.div>
                 </div>
 
                 {/* RIGHT SIDE */}
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-1 md:gap-4">
+                <div className="grid min-w-0 grid-cols-1 gap-2 sm:gap-3 lg:gap-4">
                   {techStack.slice(6, 12).map((tech, index) => (
                     <motion.div
                       key={tech.name}
@@ -978,29 +978,29 @@ export default function Home() {
                       whileHover={{ x: -5 }}
                       className="group flex min-h-[76px] items-center gap-3 rounded-xl border border-blue-400/10 bg-[#081120]/90 p-3 transition duration-300 hover:border-blue-400/40 hover:bg-blue-500/[0.07] hover:shadow-[0_0_25px_rgba(37,99,235,0.08)] sm:min-h-[90px] sm:p-4"
                     >
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/[0.04] sm:h-12 sm:w-12">
+                      <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-white/[0.04] sm:h-10 sm:w-10 lg:h-12 lg:w-12">
                         <img
                           src={tech.image}
                           alt={tech.name}
                           loading="lazy"
-                          className="h-7 w-7 object-contain transition duration-300 group-hover:scale-110 sm:h-9 sm:w-9"
+                          className="h-5 w-5 object-contain transition duration-300 group-hover:scale-110 sm:h-7 sm:w-7 lg:h-9 lg:w-9"
                         />
                       </div>
                       <div className="min-w-0">
-                        <h4 className="text-xs font-bold text-gray-200 transition group-hover:text-blue-300 sm:text-sm">
+                        <h4 className="break-words text-[9px] font-bold leading-tight text-gray-200 transition group-hover:text-blue-300 sm:text-xs lg:text-sm">
                           {tech.name}
                         </h4>
-                        <p className="mt-1 text-[10px] text-gray-500 sm:text-xs">
+                        <p className="mt-1 hidden text-[9px] leading-tight text-gray-500 min-[420px]:block sm:text-[10px] lg:text-xs">
                           {techDescriptions[tech.name]}
                         </p>
                       </div>
-                      <div className="ml-auto hidden h-2 w-2 rounded-full bg-blue-400 shadow-[0_0_10px_#60a5fa] md:block" />
+                      <div className="ml-auto hidden h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400 shadow-[0_0_10px_#60a5fa] sm:block" />
                     </motion.div>
                   ))}
                 </div>
               </div>
 
-              <p className="relative z-10 mt-7 text-center text-[10px] tracking-[0.2em] text-gray-600 sm:text-xs">
+              <p className="relative z-10 mt-5 text-center text-[8px] tracking-wider text-gray-600 sm:mt-7 sm:text-xs sm:tracking-[0.2em]">
                 TOOLS & TECHNOLOGIES I USE TO BUILD DIGITAL EXPERIENCES
               </p>
             </motion.div>
