@@ -900,7 +900,7 @@ export default function Home() {
               </svg>
 
               {/* MOBILE TITLE */}
-              <div className="relative z-10 mb-5 text-center">
+              <div className="relative z-10 mb-8 text-center lg:hidden">
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl border border-blue-400/30 bg-blue-500/10 text-2xl text-blue-300 shadow-[0_0_30px_rgba(37,99,235,0.12)]">
                   {"</>"}
                 </div>
@@ -912,8 +912,40 @@ export default function Home() {
                 </p>
               </div>
 
-              {/* TECH DIAGRAM */}
-              <div className="relative z-10 grid grid-cols-[minmax(0,1fr)_54px_minmax(0,1fr)] items-center gap-1.5 sm:grid-cols-[minmax(0,1fr)_100px_minmax(0,1fr)] sm:gap-3 lg:grid-cols-[1fr_180px_1fr] lg:gap-8">
+              {/* MOBILE TECH STACK - KHUSUS HP */}
+              <div className="relative z-10 space-y-3 lg:hidden">
+                {techStack.map((tech, index) => (
+                  <motion.div
+                    key={tech.name}
+                    initial={{ opacity: 0, y: 15 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: index * 0.06, duration: 0.35 }}
+                    className="group flex min-h-[104px] items-center gap-4 rounded-2xl border border-blue-400/[0.08] bg-[#081120]/90 px-4 py-4 transition duration-300 hover:border-blue-400/30 hover:bg-blue-500/[0.05]"
+                  >
+                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-white/[0.035]">
+                      <img
+                        src={tech.image}
+                        alt={tech.name}
+                        loading="lazy"
+                        className="h-10 w-10 object-contain transition duration-300 group-hover:scale-110"
+                      />
+                    </div>
+
+                    <div className="min-w-0">
+                      <h4 className="text-sm font-bold text-gray-200 transition group-hover:text-blue-300">
+                        {tech.name}
+                      </h4>
+                      <p className="mt-1 text-xs text-gray-500">
+                        {techDescriptions[tech.name]}
+                      </p>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+
+              {/* TECH DIAGRAM - DESKTOP */}
+              <div className="relative z-10 hidden lg:block">
+                <div className="grid grid-cols-[1fr_180px_1fr] items-center gap-8">
 
                 {/* LEFT SIDE */}
                 <div className="grid min-w-0 grid-cols-1 gap-2 sm:gap-3 lg:gap-4">
@@ -997,6 +1029,7 @@ export default function Home() {
                       <div className="ml-auto hidden h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400 shadow-[0_0_10px_#60a5fa] sm:block" />
                     </motion.div>
                   ))}
+                </div>
                 </div>
               </div>
 
