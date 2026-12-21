@@ -7,29 +7,36 @@ const projects = [
   {
     title: "Website Laundry",
     description:
-      "Website laundry modern dengan halaman layanan, pemesanan dan dashboard admin.",
+      "Website laundry modern dengan sistem layanan, pemesanan dan dashboard admin.",
     image: "/projects/laundry.jpg",
     tech: ["Next.js", "Node.js", "MySQL"],
     github: "https://github.com/",
     demo: "https://vercel.com/",
   },
-
   {
     title: "Portfolio Website",
     description:
-      "Website portfolio modern dengan desain dark, animasi dan responsive layout.",
+      "Portfolio website dengan desain futuristic, animasi dan responsive layout.",
     image: "/projects/portfolio.jpg",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/",
     demo: "https://vercel.com/",
   },
-
   {
     title: "Website Angkatan",
     description:
-      "Website angkatan Teknik Informatika untuk menampilkan mahasiswa, galeri dan informasi.",
+      "Website angkatan Teknik Informatika untuk mahasiswa, galeri dan informasi.",
     image: "/projects/website-angkatan.jpg",
     tech: ["Next.js", "Express", "MySQL"],
+    github: "https://github.com/",
+    demo: "https://vercel.com/",
+  },
+  {
+    title: "MAITARA - Villa Booking",
+    description:
+      "Website booking vila modern dengan fitur pemesanan dan dashboard admin.",
+    image: "/projects/maitara.jpg",
+    tech: ["Next.js", "TypeScript", "Prisma", "MySQL"],
     github: "https://github.com/",
     demo: "https://vercel.com/",
   },
