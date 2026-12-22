@@ -6,7 +6,6 @@ const texts = [
   "Junior Developer",
   "Web Developer",
   "Frontend Developer",
-  "Informatics Student",
 ];
 
 export default function TypingText() {
