@@ -171,6 +171,9 @@ export default function Home() {
 
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(37,99,235,0.10),transparent_35%),radial-gradient(circle_at_20%_60%,rgba(124,58,237,0.08),transparent_30%),radial-gradient(circle_at_80%_75%,rgba(6,182,212,0.06),transparent_30%)]" />
 
+        {/* TOPOGRAPHIC CONTOUR BACKGROUND */}
+        <div className="topographic-background absolute inset-0 pointer-events-none" />
+
         {/* BLUE NEBULA */}
 
         <motion.div
@@ -428,210 +431,113 @@ export default function Home() {
               </div>
             </motion.div>
 
-            {/* SPOTIFY */}
+            {/* HANGING ID CARD */}
 
             <motion.div
-              initial={{ opacity: 0, x: 30 }}
+              initial={{ opacity: 0, x: 35 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{
-                duration: 0.7,
-                delay: 0.15,
-                ease: "easeOut",
-              }}
-              className="relative flex min-h-0 w-full items-center justify-center lg:min-h-[500px]"
+              transition={{ duration: 0.9, delay: 0.2 }}
+              className="relative flex min-h-[480px] w-full items-center justify-center overflow-hidden sm:min-h-[580px]"
             >
-              <div className="absolute h-[280px] w-[280px] rounded-full bg-blue-600/10 blur-[80px] sm:h-[380px] sm:w-[380px] sm:blur-[100px]" />
+              {/* BLUE ATMOSPHERE */}
 
-              <div className="relative w-full max-w-[500px] overflow-hidden rounded-[1.4rem] border border-white/10 bg-[#080b12]/95 p-2 shadow-[0_0_50px_rgba(37,99,235,0.12)] backdrop-blur-md sm:rounded-[1.7rem] sm:p-3">
-                {/* HEADER */}
+              <div className="absolute left-1/2 top-1/2 h-[350px] w-[350px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-600/20 blur-[110px] sm:h-[450px] sm:w-[450px]" />
 
-                <div className="flex items-center justify-between gap-3 px-2 pb-3 pt-2 sm:px-4 sm:pb-4 sm:pt-3">
-                  <div className="min-w-0">
-                    <h3 className="truncate text-lg font-bold text-white sm:text-2xl">
-                      Daily Rotation
-                    </h3>
+              {/* BACKGROUND DECORATION */}
 
-                    <p className="mt-1 truncate text-xs text-gray-500 sm:text-sm">
-                      My Spotify Playlist...
-                    </p>
-                  </div>
+              <div className="absolute left-1/2 top-1/2 h-[330px] w-[330px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-blue-400/[0.08] sm:h-[420px] sm:w-[420px]" />
 
-                  {/* SPOTIFY LOGO */}
-
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white shadow-lg sm:h-10 sm:w-10">
-                    <svg
-                      viewBox="0 0 24 24"
-                      className="h-5 w-5 fill-black sm:h-6 sm:w-6"
-                    >
-                      <path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0Zm5.48 17.3c-.22.36-.69.47-1.05.25-2.88-1.76-6.5-2.16-10.77-1.18-.41.09-.82-.16-.91-.57-.09-.41.16-.82.57-.91 4.67-1.07 8.67-.61 11.91 1.37.37.22.48.69.25 1.04Zm1.41-3.14c-.28.45-.86.59-1.31.31-3.3-2.03-8.34-2.62-12.25-1.42-.5.15-1.03-.13-1.18-.63-.15-.5.13-1.03.63-1.18 4.47-1.36 10.04-.7 13.84 1.64.45.28.59.86.27 1.28Zm.12-3.27C15.05 8.4 8.4 8.16 4.45 9.36c-.6.18-1.24-.16-1.42-.76-.18-.6.16-1.24.76-1.42 4.54-1.38 10.23-1.11 14.98 1.71.54.32.71 1.02.39 1.56-.31.54-1.02.72-1.57.4Z" />
-                    </svg>
-                  </div>
-                </div>
-
-                {/* SPOTIFY */}
-
-                <div className="overflow-hidden rounded-xl sm:rounded-2xl">
-                  <iframe
-                    data-testid="embed-iframe"
-                    style={{
-                      borderRadius: "12px",
-                      border: "none",
-                    }}
-                    src="https://open.spotify.com/embed/playlist/0pFLRsPY4oYNNDO3VCF7z2?utm_source=generator&si=38f4d089c65948b3"
-                    width="100%"
-                    height="352"
-                    frameBorder="0"
-                    allowFullScreen
-                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                    loading="lazy"
-                    className="block h-[300px] w-full sm:h-[352px]"
-                    title="Bayu Spotify Playlist"
-                  />
-                </div>
-
-                {/* FOOTER */}
-
-                <div className="flex flex-col gap-3 px-1 pb-1 pt-3 min-[380px]:flex-row min-[380px]:items-center min-[380px]:justify-between sm:px-2 sm:pt-4">
-                  <div className="min-w-0">
-                    <p className="text-[10px] uppercase tracking-[0.18em] text-blue-400 sm:text-xs">
-                      My Spotify
-                    </p>
-
-                    <p className="mt-1 text-xs text-gray-500 sm:text-sm">
-                      Updated Playlist
-                    </p>
-                  </div>
-
-                  <a
-                    href="https://open.spotify.com/playlist/0pFLRsPY4oYNNDO3VCF7z2"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs text-gray-400 transition hover:border-green-400/30 hover:bg-green-500/10 hover:text-white min-[380px]:w-auto"
-                  >
-                    Open Spotify ↗
-                  </a>
-                </div>
-              </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
-
-      {/* =====================================================
-          ABOUT
-      ===================================================== */}
-
-      <section
-        id="about"
-        className="relative scroll-mt-24 py-20 sm:py-24 md:py-32"
-      >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionTitle
-            eyebrow="01 / About"
-            title="The Person Behind The Code"
-            description="Mengenal lebih dekat siapa saya, pendidikan dan perjalanan saya di dunia teknologi."
-          />
-
-          <div className="mt-14 grid items-center gap-12 sm:mt-16 md:mt-20 md:grid-cols-2 md:gap-16">
-            {/* PROFILE - HANGING ID CARD */}
-
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className="relative flex justify-center pt-2 sm:pt-0"
-            >
-              {/* BLUE GLOW */}
-
-              <div className="absolute left-1/2 top-28 h-72 w-72 -translate-x-1/2 rounded-full bg-blue-600/20 blur-[90px]" />
+              <div className="absolute left-1/2 top-1/2 h-[260px] w-[260px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-cyan-400/[0.08] sm:h-[340px] sm:w-[340px]" />
 
               {/* HANGING CARD */}
 
               <motion.div
                 animate={{
-                  rotate: [-4, 4, -4],
-                  y: [0, 4, 0],
+                  rotate: [-3, 3, -3],
                 }}
                 transition={{
-                  rotate: {
-                    duration: 3,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                  },
-                  y: {
-                    duration: 3,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                  },
+                  duration: 4,
+                  repeat: Infinity,
+                  ease: "easeInOut",
                 }}
-                className="relative z-10 flex flex-col items-center"
+                className="relative z-10 flex origin-top flex-col items-center"
                 style={{ transformOrigin: "top center" }}
               >
-                {/* LANYARD */}
+                {/* LANYARD - SINGLE STRAP */}
 
-                <div className="relative flex h-[105px] w-[100px] justify-center">
-                  <div className="absolute left-[18px] top-0 h-[90px] w-[27px] rotate-[12deg] rounded-b-md border-x border-blue-300/20 bg-gradient-to-b from-blue-500 via-blue-700 to-blue-950 shadow-[0_0_15px_rgba(37,99,235,0.3)]" />
+                <div className="relative flex h-[115px] w-[70px] justify-center">
 
-                  <div className="absolute right-[18px] top-0 h-[90px] w-[27px] -rotate-[12deg] rounded-b-md border-x border-cyan-300/20 bg-gradient-to-b from-cyan-500 via-blue-700 to-blue-950 shadow-[0_0_15px_rgba(6,182,212,0.2)]" />
+                  {/* SINGLE BLACK RIBBON */}
 
-                  <div className="absolute top-3 h-14 w-[3px] rounded-full bg-white/20" />
+                  <div className="absolute top-0 h-[103px] w-[25px] overflow-hidden rounded-b-sm border-x border-white/10 bg-gradient-to-r from-[#080a10] via-[#252b35] to-[#080a10] shadow-[0_4px_15px_rgba(0,0,0,0.5)]">
 
-                  {/* METAL CLIP */}
+                    <div className="absolute left-[3px] top-0 h-full w-px bg-white/10" />
 
-                  <div className="absolute bottom-0 z-20 flex h-10 w-8 items-center justify-center rounded-lg border border-gray-400/40 bg-gradient-to-br from-gray-300 via-gray-500 to-gray-800 shadow-lg">
-                    <div className="h-5 w-3 rounded-full border-2 border-gray-300/80" />
+                    <div className="absolute right-[3px] top-0 h-full w-px bg-white/10" />
+
+                    <div className="flex h-full items-center justify-center">
+                      <span className="rotate-180 text-[7px] font-black tracking-[0.18em] text-gray-300/80 [writing-mode:vertical-rl]">
+                        BAYU • DEVELOPER •
+                      </span>
+                    </div>
+
                   </div>
+
+                  {/* METAL CONNECTOR */}
+
+                  <div className="absolute bottom-0 z-20 flex h-7 w-6 items-center justify-center rounded-md border border-gray-400/50 bg-gradient-to-br from-gray-200 via-gray-500 to-gray-800 shadow-lg">
+                    <div className="h-4 w-2.5 rounded-full border-2 border-gray-300" />
+                  </div>
+
                 </div>
 
-                {/* ID CARD */}
+                {/* ID CARD BODY */}
 
-                <div className="relative w-[245px] overflow-hidden rounded-[1.4rem] border border-blue-300/30 bg-gradient-to-br from-[#111b2c] via-[#07101d] to-[#020711] p-2 shadow-[0_20px_70px_rgba(0,0,0,0.6),0_0_35px_rgba(37,99,235,0.18)] sm:w-[285px]">
+                <div className="relative w-[255px] overflow-hidden rounded-[1.5rem] border border-blue-300/30 bg-gradient-to-br from-[#14243a] via-[#07101d] to-[#020711] p-2 shadow-[0_25px_90px_rgba(0,0,0,0.7),0_0_45px_rgba(37,99,235,0.22)] sm:w-[300px]">
                   {/* CARD HEADER */}
 
-                  <div className="relative flex items-center justify-between px-3 py-3">
+                  <div className="flex items-center justify-between px-3 py-3">
                     <div>
                       <p className="text-[9px] font-bold uppercase tracking-[0.25em] text-blue-400">
-                        Personal Identity
+                        Digital Identity
                       </p>
-
                       <p className="mt-1 text-xs font-black tracking-wider text-white">
                         BAYU SAMUDRA
                       </p>
                     </div>
 
-                    <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-blue-400/20 bg-blue-500/10 text-xs font-black text-blue-400">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-blue-400/30 bg-blue-500/10 text-sm font-black text-blue-400">
                       B.
                     </div>
                   </div>
 
-                  {/* PHOTO */}
+                  {/* PROFILE PHOTO */}
 
-                  <div className="relative h-[280px] overflow-hidden rounded-xl border border-white/10 bg-[#080d18] sm:h-[320px]">
+                  <div className="relative h-[290px] overflow-hidden rounded-xl border border-white/10 bg-[#080d18] sm:h-[340px]">
                     <img
-                      src="/profile.png"
-                      alt="Foto Bayu Samudra"
-                      loading="lazy"
+                      src="/ubay.jpg"
+                      alt="Bayu Samudra"
+                      loading="eager"
                       className="h-full w-full object-cover object-center"
                     />
 
                     <div className="absolute inset-0 bg-gradient-to-t from-[#020711] via-transparent to-transparent" />
 
-                    <div className="absolute bottom-4 left-4">
-                      <p className="text-[9px] font-semibold uppercase tracking-[0.3em] text-cyan-400">
-                        Developer
+                    <div className="absolute bottom-5 left-4">
+                      <p className="text-[9px] font-bold uppercase tracking-[0.3em] text-cyan-400">
+                        Web Developer
                       </p>
 
-                      <h3 className="mt-1 text-xl font-black tracking-wide text-white sm:text-2xl">
+                      <h3 className="mt-1 text-2xl font-black tracking-wide text-white sm:text-3xl">
                         BAYU
                       </h3>
 
-                      <p className="text-[10px] font-medium tracking-[0.15em] text-gray-300">
+                      <p className="mt-1 text-[9px] font-semibold tracking-[0.2em] text-gray-300 sm:text-[10px]">
                         FULL STACK DEVELOPER
                       </p>
                     </div>
 
-                    <div className="absolute right-3 top-3 rounded-md border border-white/20 bg-black/30 px-2 py-1 backdrop-blur-md">
+                    <div className="absolute right-3 top-3 rounded-md border border-white/20 bg-black/40 px-2 py-1 backdrop-blur-md">
                       <span className="text-[8px] font-bold tracking-widest text-white">
                         2026
                       </span>
@@ -651,62 +557,200 @@ export default function Home() {
                       </p>
                     </div>
 
-                    <div className="h-7 w-7 rounded-full border border-blue-400/30 bg-blue-500/10 p-1">
+                    <div className="h-8 w-8 rounded-full border border-blue-400/30 bg-blue-500/10 p-1">
                       <div className="h-full w-full rounded-full border border-cyan-400/50" />
                     </div>
                   </div>
 
-                  <div className="pointer-events-none absolute inset-0 rounded-[1.4rem] bg-gradient-to-tr from-blue-500/[0.04] via-transparent to-cyan-400/[0.06]" />
+                  <div className="pointer-events-none absolute inset-0 rounded-[1.5rem] bg-gradient-to-tr from-blue-500/[0.05] via-transparent to-cyan-400/[0.08]" />
                 </div>
 
-                {/* BOTTOM CLIP DETAIL */}
+                {/* BOTTOM CLIP */}
 
                 <div className="mt-2 h-2 w-12 rounded-full border border-gray-500/30 bg-gradient-to-b from-gray-500 to-gray-900" />
               </motion.div>
-            </motion.div>
 
-            {/* ABOUT TEXT */}
+              {/* FLOATING STATUS */}
 
-            <motion.div
-              initial={{ opacity: 0, x: 25 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-            >
-              <p className="text-xl font-bold text-blue-400 sm:text-2xl">
-                Hi, I'm Bayu.
-              </p>
-
-              <h3 className="mt-3 text-3xl font-black leading-tight sm:text-4xl md:text-5xl">
-                Mahasiswa Teknik Informatika.
-              </h3>
-
-              <p className="mt-6 text-sm leading-7 text-gray-400 sm:text-base sm:leading-8">
-                Saya adalah mahasiswa Teknik Informatika yang memiliki
-                ketertarikan pada pengembangan website, aplikasi, frontend dan
-                backend.
-              </p>
-
-              <p className="mt-4 text-sm leading-7 text-gray-400 sm:text-base sm:leading-8">
-                Saya senang mempelajari teknologi baru dan membangun berbagai
-                project digital yang modern, interaktif, responsive dan mudah
-                digunakan.
-              </p>
-
-              <div className="mt-7 grid gap-4 sm:mt-8 sm:grid-cols-2">
-                <InfoCard
-                  icon="🎓"
-                  title="Universitas Khairun"
-                  text="Teknik Informatika • 2025 - Present"
-                />
-
-                <InfoCard
-                  icon="🏫"
-                  title="SMA Negeri 1 Sanana"
-                  text="IPS • 2021 - 2024"
-                />
+              <div className="absolute bottom-5 right-0 z-20 rounded-xl border border-blue-400/20 bg-[#081426]/90 px-3 py-3 shadow-xl backdrop-blur-xl sm:bottom-8 sm:right-2 sm:px-4">
+                <div className="flex items-center gap-2">
+                  <span className="h-2 w-2 rounded-full bg-green-400 shadow-[0_0_10px_#4ade80]" />
+                  <span className="text-[9px] font-semibold text-gray-300 sm:text-xs">
+                   
+                  </span>
+                </div>
               </div>
             </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* =====================================================
+          ABOUT
+      ===================================================== */}
+
+      <section
+        id="about"
+        className="relative isolate scroll-mt-24 overflow-hidden py-24 sm:py-28 lg:min-h-screen lg:py-32"
+      >
+        {/* SUBTLE TOPOGRAPHIC BACKGROUND */}
+
+        <div
+          className="pointer-events-none absolute inset-0 -z-10 opacity-[0.12]"
+          style={{
+            backgroundImage: "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2394a3b8' stroke-width='0.8' opacity='0.55'%3E%3Cpath d='M-50 80 Q50 0 120 80 T280 80 T450 80 M-50 110 Q50 30 120 110 T280 110 T450 110 M-50 140 Q50 60 120 140 T280 140 T450 140 M-50 260 Q50 180 120 260 T280 260 T450 260 M-50 290 Q50 210 120 290 T280 290 T450 290 M-50 320 Q50 240 120 320 T280 320 T450 320'/%3E%3C/g%3E%3C/svg%3E\")",
+            backgroundSize: "480px 480px",
+          }}
+        />
+
+        <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-600/[0.08] blur-[130px]" />
+
+        <div className="mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-12">
+
+          {/* SECTION TITLE */}
+
+          <motion.div
+            initial={{ opacity: 0, y: -20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7 }}
+            className="mb-12 text-center sm:mb-16"
+          >
+            <p className="text-xs font-semibold uppercase tracking-[0.4em] text-blue-400">
+              Get To Know Me
+            </p>
+
+            <h2 className="mt-3 text-4xl font-black tracking-tight text-white sm:text-5xl md:text-6xl">
+              About Me
+            </h2>
+          </motion.div>
+
+          {/* THREE COLUMN PROFILE */}
+
+          <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr_1fr] lg:gap-8 xl:gap-12">
+
+            {/* LEFT: NAME */}
+
+            <motion.div
+              initial={{ opacity: 0, x: -35 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7 }}
+              className="relative z-10 order-1 text-center lg:text-left"
+            >
+              <p className="text-3xl font-bold text-blue-500 sm:text-4xl md:text-5xl">
+                Hi, I'm
+              </p>
+
+              <h3 className="mt-2 text-5xl font-black leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-5xl xl:text-6xl">
+                Bayu
+                <br />
+                Samudra
+                <br />
+                Ayub.
+              </h3>
+
+              <p className="mt-5 text-sm font-medium tracking-wide text-gray-400 sm:text-base">
+                Informatics Engineering Student
+              </p>
+
+              <a
+                href="#contact"
+                className="mt-8 inline-flex items-center gap-3 rounded-xl bg-blue-600 px-6 py-3.5 text-sm font-bold text-white shadow-[0_0_25px_rgba(37,99,235,0.2)] transition duration-300 hover:-translate-y-1 hover:bg-blue-500 hover:shadow-[0_0_35px_rgba(37,99,235,0.4)]"
+              >
+                Contact Me
+                <span>↗</span>
+              </a>
+            </motion.div>
+
+            {/* CENTER: PROFILE PHOTO */}
+
+            <motion.div
+              initial={{ opacity: 0, y: 35, scale: 0.95 }}
+              whileInView={{ opacity: 1, y: 0, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.9 }}
+              className="relative order-2 mx-auto flex h-[390px] w-full max-w-[390px] items-end justify-center sm:h-[480px] lg:h-[540px] lg:max-w-none"
+            >
+              <div className="absolute bottom-10 left-1/2 h-[280px] w-[280px] -translate-x-1/2 rounded-full bg-blue-600/20 blur-[90px] sm:h-[350px] sm:w-[350px]" />
+
+              <img
+                src="/profile.png"
+                alt="Bayu Samudra Ayub"
+                loading="lazy"
+                className="relative z-10 h-full w-full object-contain object-bottom drop-shadow-[0_0_35px_rgba(37,99,235,0.12)]"
+              />
+
+              <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-20 h-24 bg-gradient-to-t from-[#01030a] to-transparent" />
+            </motion.div>
+
+            {/* RIGHT: DESCRIPTION */}
+
+            <motion.div
+              initial={{ opacity: 0, x: 35 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7 }}
+              className="relative z-10 order-3 text-center lg:text-left"
+            >
+              <p className="text-sm leading-7 text-gray-400 sm:text-base sm:leading-8">
+                Sebagai mahasiswa Fakultas Teknik Universitas Khairun, saya
+                berfokus pada pengembangan teknologi yang tidak hanya
+                fungsional, tetapi juga menghadirkan pengalaman digital yang
+                menarik dan berdampak.
+              </p>
+
+              <p className="mt-5 text-sm leading-7 text-gray-400 sm:text-base sm:leading-8">
+                Saya memiliki ketertarikan pada pengembangan website,
+                frontend, backend, serta membangun aplikasi modern yang
+                interaktif dan mudah digunakan.
+              </p>
+
+              {/* EDUCATION */}
+
+              <div className="mt-8 space-y-4">
+
+                <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.035] p-4 text-left backdrop-blur-md transition duration-300 hover:border-blue-400/30 hover:bg-blue-500/[0.05]">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-2xl">
+                    🎓
+                  </div>
+
+                  <div className="min-w-0">
+                    <h4 className="font-bold text-white">
+                      Universitas Khairun
+                    </h4>
+                    <p className="mt-1 text-xs text-gray-500 sm:text-sm">
+                      Teknik Informatika · 2025 - Present
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.035] p-4 text-left backdrop-blur-md transition duration-300 hover:border-blue-400/30 hover:bg-blue-500/[0.05]">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-2xl">
+                    🏫
+                  </div>
+
+                  <div className="min-w-0">
+                    <h4 className="font-bold text-white">
+                      SMA Negeri 1 Sanana
+                    </h4>
+                    <p className="mt-1 text-xs text-gray-500 sm:text-sm">
+                      IPS · 2021 - 2024
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+
+              <a
+                href="#portfolio"
+                className="mt-8 inline-flex items-center gap-3 rounded-xl border border-blue-400/30 bg-blue-500/10 px-6 py-3.5 text-sm font-bold text-blue-300 transition duration-300 hover:-translate-y-1 hover:border-blue-400/60 hover:bg-blue-500/20 hover:text-white"
+              >
+                View Projects
+                <span>↗</span>
+              </a>
+            </motion.div>
+
           </div>
         </div>
       </section>
@@ -1162,28 +1206,28 @@ export default function Home() {
                 <SocialCard
                   title="WhatsApp"
                   description="Let's Connect"
-                  icon="WA"
+                  icon="whatsapp"
                   href="https://wa.me/6282396703946"
                 />
 
                 <SocialCard
                   title="Instagram"
                   description="Follow me"
-                  icon="IG"
+                  icon="instagram"
                   href="https://instagram.com/"
                 />
 
                 <SocialCard
                   title="GitHub"
                   description="See my projects"
-                  icon="GH"
+                  icon="github"
                   href="https://github.com/"
                 />
 
                 <SocialCard
                   title="LinkedIn"
                   description="Professional profile"
-                  icon="in"
+                  icon="linkedin"
                   href="https://linkedin.com/"
                 />
               </div>
@@ -1231,18 +1275,18 @@ function SectionTitle({
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      transition={{ duration: 0.5 }}
-      className="max-w-3xl"
+      transition={{ duration: 0.6 }}
+      className="mb-12 text-center"
     >
-      <p className="text-[10px] uppercase tracking-[0.25em] text-blue-400 sm:text-xs sm:tracking-[0.35em]">
+      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.3em] text-blue-400">
         {eyebrow}
       </p>
 
-      <h2 className="mt-3 text-3xl font-black leading-tight tracking-tight sm:mt-4 sm:text-4xl md:text-6xl">
+      <h2 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
         {title}
       </h2>
 
-      <p className="mt-4 text-sm leading-7 text-gray-500 sm:mt-5 sm:text-base sm:leading-8">
+      <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-400 sm:text-base">
         {description}
       </p>
     </motion.div>
@@ -1250,42 +1294,7 @@ function SectionTitle({
 }
 
 /* =========================================================
-   INFO CARD
-========================================================= */
-
-function InfoCard({
-  icon,
-  title,
-  text,
-}: {
-  icon: string;
-  title: string;
-  text: string;
-}) {
-  return (
-    <motion.div
-      whileHover={{ y: -3 }}
-      className="rounded-xl border border-white/10 bg-white/[0.025] p-4 transition duration-300 hover:border-blue-400/20 hover:bg-blue-500/[0.03] sm:rounded-2xl sm:p-5"
-    >
-      <div className="flex gap-3 sm:gap-4">
-        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-sm sm:h-11 sm:w-11 sm:text-base">
-          {icon}
-        </div>
-
-        <div className="min-w-0">
-          <p className="text-sm font-semibold sm:text-base">{title}</p>
-
-          <p className="mt-1 text-[11px] leading-5 text-gray-500 sm:text-xs">
-            {text}
-          </p>
-        </div>
-      </div>
-    </motion.div>
-  );
-}
-
-/* =========================================================
-   SOCIAL CARD
+   SOCIAL CARD - OFFICIAL PLATFORM ICONS
 ========================================================= */
 
 function SocialCard({
@@ -1304,17 +1313,58 @@ function SocialCard({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      aria-label={`Visit ${title}`}
       className="group flex min-w-0 items-center gap-3 rounded-xl border border-white/10 bg-white/[0.025] p-3 transition duration-300 hover:-translate-y-1 hover:border-blue-400/30 hover:bg-blue-500/[0.05] hover:shadow-[0_0_20px_rgba(37,99,235,0.08)] sm:gap-4 sm:rounded-2xl sm:p-4"
     >
-      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-xs font-bold text-blue-400 transition group-hover:bg-blue-500/20 sm:h-12 sm:w-12 sm:text-sm">
-        {icon}
+      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-400 transition group-hover:bg-blue-500/20 sm:h-12 sm:w-12">
+        <svg
+          viewBox="0 0 24 24"
+          className="h-6 w-6"
+          fill="currentColor"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          {icon === "whatsapp" && (
+            <path d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.58 0 .24 5.34.24 11.89c0 2.1.55 4.15 1.59 5.96L.14 24l6.3-1.65a11.9 11.9 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.8 11.8 0 0 0-3.51-8.43ZM12.14 21.8a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98.99-3.64-.24-.37a9.88 9.88 0 1 1 8.39 4.62Zm5.43-7.33c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.46-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+          )}
+
+          {icon === "instagram" && (
+            <>
+              <rect
+                x="3"
+                y="3"
+                width="18"
+                height="18"
+                rx="5"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+              />
+              <circle
+                cx="12"
+                cy="12"
+                r="4"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+              />
+              <circle cx="17.5" cy="6.5" r="1.2" />
+            </>
+          )}
+
+          {icon === "github" && (
+            <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.05c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.24-5.1 5.51.4.35.76 1.03.76 2.08V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z" />
+          )}
+
+          {icon === "linkedin" && (
+            <path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9.5h3.8v11.2H3.3V9.5Zm6.1 0H13v1.53h.05c.5-.95 1.73-1.95 3.56-1.95 3.8 0 4.5 2.5 4.5 5.75v5.87h-3.8v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29H9.4V9.5Z" />
+          )}
+        </svg>
       </div>
 
       <div className="min-w-0 flex-1">
         <p className="truncate text-sm font-semibold sm:text-base">
           {title}
         </p>
-
         <p className="mt-1 truncate text-[10px] text-gray-500 sm:text-xs">
           {description}
         </p>

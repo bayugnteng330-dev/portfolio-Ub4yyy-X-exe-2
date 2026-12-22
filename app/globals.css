@@ -1882,3 +1882,154 @@ main::before {
     animation: none;
   }
 }
+
+/* TOPOGRAPHIC CONTOUR BACKGROUND */
+.topographic-background {
+  background-image: url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22900%22%20height%3D%22700%22%20viewBox%3D%220%200%20900%20700%22%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.25%22%20stroke-opacity%3D%22.34%22%3E%0A%3Cpath%20d%3D%22M-80%2090%20C20%2020%2060%2020%20110%2090%20S190%20180%20250%20100%20S340%20-20%20420%2040%20S510%20160%20590%20100%20S730%200%20820%2070%20S940%20130%20980%2060%22%2F%3E%0A%3Cpath%20d%3D%22M-80%20120%20C20%2050%2070%2055%20120%20120%20S190%20210%20270%20130%20S350%2010%20430%2070%20S520%20190%20610%20130%20S740%2030%20830%20100%20S940%20160%20980%2090%22%2F%3E%0A%3Cpath%20d%3D%22M-70%20155%20C20%2085%2085%2090%20135%20150%20S205%20245%20285%20165%20S370%2045%20450%20105%20S535%20225%20625%20165%20S755%2065%20845%20135%20S950%20195%20990%20125%22%2F%3E%0A%3Cpath%20d%3D%22M-90%20330%20C-20%20270%2060%20280%20100%20340%20S130%20440%20220%20410%20S310%20290%20390%20330%20S470%20440%20550%20400%20S650%20280%20730%20330%20S850%20450%20920%20390%22%2F%3E%0A%3Cpath%20d%3D%22M-90%20360%20C-10%20300%2070%20310%20110%20370%20S145%20470%20235%20440%20S325%20320%20405%20360%20S485%20470%20565%20430%20S665%20310%20745%20360%20S865%20480%20935%20420%22%2F%3E%0A%3Cpath%20d%3D%22M-90%20390%20C0%20330%2080%20340%20120%20400%20S160%20500%20250%20470%20S340%20350%20420%20390%20S500%20500%20580%20460%20S680%20340%20760%20390%20S880%20510%20950%20450%22%2F%3E%0A%3Cpath%20d%3D%22M-60%20570%20C30%20500%20100%20510%20150%20570%20S220%20670%20300%20610%20S390%20490%20470%20540%20S560%20650%20640%20590%20S760%20480%20840%20540%20S940%20640%20990%20570%22%2F%3E%0A%3Cpath%20d%3D%22M-60%20600%20C30%20530%20110%20540%20160%20600%20S230%20700%20310%20640%20S400%20520%20480%20570%20S570%20680%20650%20620%20S770%20510%20850%20570%20S950%20670%201000%20600%22%2F%3E%0A%3Cpath%20d%3D%22M-60%20630%20C40%20560%20120%20570%20170%20630%20S240%20730%20320%20670%20S410%20550%20490%20600%20S580%20710%20660%20650%20S780%20540%20860%20600%20S960%20700%201010%20630%22%2F%3E%0A%3Cpath%20d%3D%22M180%20-80%20C120%2010%20130%2080%20190%20120%20S290%20170%20270%20250%20S180%20340%20230%20410%20S340%20470%20320%20550%20S250%20650%20310%20760%22%2F%3E%0A%3Cpath%20d%3D%22M210%20-80%20C150%2010%20160%2080%20220%20120%20S320%20170%20300%20250%20S210%20340%20260%20410%20S370%20470%20350%20550%20S280%20650%20340%20760%22%2F%3E%0A%3Cpath%20d%3D%22M240%20-80%20C180%2010%20190%2080%20250%20120%20S350%20170%20330%20250%20S240%20340%20290%20410%20S400%20470%20380%20550%20S310%20650%20370%20760%22%2F%3E%0A%3Cpath%20d%3D%22M690%20-80%20C630%2010%20640%2080%20700%20120%20S800%20170%20780%20250%20S690%20340%20740%20410%20S850%20470%20830%20550%20S760%20650%20820%20760%22%2F%3E%0A%3Cpath%20d%3D%22M720%20-80%20C660%2010%20670%2080%20730%20120%20S830%20170%20810%20250%20S720%20340%20770%20410%20S880%20470%20860%20550%20S790%20650%20850%20760%22%2F%3E%0A%3Cpath%20d%3D%22M750%20-80%20C690%2010%20700%2080%20760%20120%20S860%20170%20840%20250%20S750%20340%20800%20410%20S910%20470%20890%20550%20S820%20650%20880%20760%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E');
+  background-size: 900px 700px;
+  background-position: center center;
+  background-repeat: repeat;
+  opacity: 0.48;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .topographic-background {
+    background-size: 650px 520px;
+    opacity: 0.38;
+  }
+}
+
+/* =========================================
+   ANIMATED TOPOGRAPHIC CONTOUR
+========================================= */
+
+.topographic-background {
+  animation: topographicFlow 65s linear infinite;
+  will-change: background-position;
+}
+
+@keyframes topographicFlow {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: 180px 140px;
+  }
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 640px) {
+  .topographic-background {
+    animation-duration: 85s;
+  }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  .topographic-background {
+    animation: none;
+  }
+}
+
+/* =========================================
+   SMOOTH FLOWING TOPOGRAPHIC BACKGROUND
+========================================= */
+
+.topographic-background {
+  background-size: 1100px 850px;
+  background-repeat: repeat;
+  background-position: 0 0;
+  opacity: 0.42;
+  animation: contourFlow 45s linear infinite;
+  will-change: background-position;
+}
+
+@keyframes contourFlow {
+  0% {
+    background-position: 0 0;
+  }
+
+  25% {
+    background-position: 110px 70px;
+  }
+
+  50% {
+    background-position: 220px 140px;
+  }
+
+  75% {
+    background-position: 330px 210px;
+  }
+
+  100% {
+    background-position: 440px 280px;
+  }
+}
+
+@media (max-width: 640px) {
+  .topographic-background {
+    background-size: 850px 650px;
+    opacity: 0.35;
+    animation-duration: 60s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topographic-background {
+    animation: none;
+  }
+}
+
+/* =========================================
+   TOPOGRAPHIC BACKGROUND - DESKTOP & MOBILE
+========================================= */
+
+.topographic-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  pointer-events: none;
+
+  background-repeat: repeat;
+  background-size: 900px 700px;
+  background-position: 0 0;
+
+  opacity: 0.42;
+  animation: contourFlow 45s linear infinite;
+
+  transform: translateZ(0);
+  will-change: background-position;
+}
+
+@keyframes contourFlow {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: 440px 280px;
+  }
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .topographic-background {
+    background-size: 800px 620px;
+    opacity: 0.38;
+    animation-duration: 55s;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 640px) {
+  .topographic-background {
+    background-size: 650px 520px;
+    background-position: 0 0;
+    opacity: 0.38;
+    animation: contourFlow 65s linear infinite;
+    transform: translate3d(0, 0, 0);
+  }
+}
